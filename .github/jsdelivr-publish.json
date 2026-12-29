@@ -10,8 +10,7 @@
     "overwrite",
     "rule",
     "script",
-    "shell",
-    "wiki"
+    "shell"
   ],
   "deferred_sources": [
     "rule/Custom_Direct.list",
@@ -19,6 +18,7 @@
     "rule/Steam_CDN.list",
     "rule/Encrypted_DNS.list",
     "rule/Game_Download_CDN.list",
+    "rule/Tailscale_STUN.list",
     "rule/game_rule/Battlefield-1/Battlefield-1_Windows-PC_Africa.list",
     "rule/game_rule/Battlefield-1/Battlefield-1_Windows-PC_All-Servers.list",
     "rule/game_rule/Battlefield-1/Battlefield-1_Windows-PC_Americas.list",

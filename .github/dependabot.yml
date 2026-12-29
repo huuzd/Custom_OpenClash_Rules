@@ -25,11 +25,11 @@ updates:
       prefix: "chore"
       include: "scope"
 
-  - package-ecosystem: "pip"
-    directory: "/"
+  - package-ecosystem: "npm"
+    directory: "/workers/repository-mirror"
     schedule:
       interval: "daily"
-      time: "02:50"
+      time: "03:00"
       timezone: "Asia/Shanghai"
     open-pull-requests-limit: 5
     rebase-strategy: "auto"
